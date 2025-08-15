@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/MedievalQuest/src/states/Playing.java</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/MedievalQuest/src/res/game.png</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/MedievalQuest/src/Entities/Player.java</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/MedievalQuest/src/Entities/Snake.java</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/MedievalQuest/src/Entities/EnemyManager.java</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/MedievalQuest/src/Entities/Enemy.java</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/MedievalQuest/src/Entities/Entity.java</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/MedievalQuest/src/utilz/LoadSave.java</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/MedievalQuest/src/Entities/FireballManager.java</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/MedievalQuest/src/Entities/Fireball.java</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/MedievalQuest/src/utilz/Constants.java</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/MedievalQuest/src/utilz/SoundPlayer.java</file>
+        </group>
+    </open-files>
+</project-private>
